@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Get An Intervention</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="navbar">
+        <div class="logo">GET AN <span>INTERVENTION</span></div>
+        <button
+          class="hamburger"
+          id="hamburgerBtn"
+          aria-label="Open navigation menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="mainNav">
+          <ul>
+            <li><a href="#" class="active">HOME</a></li>
+            <li><a href="#">ABOUT</a></li>
+            <li><a href="#">CONTACT</a></li>
+          </ul>
+          <span class="call"
+            >CALL NOW FOR A CONSULT: <strong>123.456.7890</strong></span
+          >
+        </nav>
+      </div>
+
+      <div class="hero-content-box">
+        <div class="hero-content">
+          <h1><span>GET AN</span> INTERVENTION</h1>
+          <p>
+            Showing greater respect to older adults can be done in several ways:
+            acknowledging and putting to use the talents and skills of older
+            adults; creating intergenerational initiatives; and allowing older
+            adults to stay active and independent for as long as possible.
+          </p>
+        </div>
+        <div class="contact-box">
+          <h2>Contact Us</h2>
+          <form id="contactForm">
+            <div class="form-row">
+              <input type="text" placeholder="First Name" required />
+              <input type="text" placeholder="Last Name" required />
+            </div>
+            <div class="form-row">
+              <input type="email" placeholder="Business Email" required />
+              <input type="text" placeholder="Company" />
+            </div>
+            <div class="form-row">
+              <select required>
+                <option value="">Country</option>
+                <option>India</option>
+                <option>USA</option>
+                <option>UK</option>
+                <option>Germany</option>
+              </select>
+            </div>
+            <button type="submit">Submit</button>
+          </form>
+        </div>
+      </div>
+      <!-- ✅ New Decorative Curve at Bottom -->
+      <div class="hero-bottom-shape">
+        <img
+          src="assets/Group53.png"
+          alt="Curved png shape"
+          class="curve-shape"
+        /><img
+          src="assets/Rectangle2.png"
+          alt="Curved SVG shape"
+          class="curve-shape2"
+        />
+      </div>
+    </header>
+
+    <section class="we-understand">
+      <div class="cards">
+        <img src="assets/MaskGroup1.png" alt="Elderly 1" />
+        <img src="assets/MaskGroup2.png" alt="Elderly 2" />
+        <img src="assets/MaskGroup3.png" alt="Elderly 3" />
+      </div>
+
+      <div>
+        <h2>WE <span>UNDERSTAND</span></h2>
+      </div>
+
+      <div class="text">
+        <div>
+          <p>
+            Older adults want to play active and meaningful roles in their
+            lives, including as part of a social network, a neighborhood, and a
+            community. Service providers and policymakers must consider that a
+            lack of sense of purpose can become problematic as people age.
+            Engaging them in leisure activities and volunteer work is important.
+          </p>
+        </div>
+        <div>
+          <p>
+            Older adults want to stay active and contribute to society in a
+            reciprocal manner (meaning that they want to exchange their services
+            and skills with others for the mutual benefit of the neighborhood or
+            community). Qualitative and quantitative studies published from 2005
+            to 2016 examining the social needs of older adults were eligible for
+            inclusion.
+          </p>
+        </div>
+        <div>
+          <p>
+            To stimulate social contacts, neighborhood initiatives can be
+            developed. Social meeting places, such as pubs and churches can help
+            to foster the development of close and peripheral relationships.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonial">
+      <div class="testimonial-container">
+        <button class="slider-btn left" onclick="prevSlide()">&#10094;</button>
+
+        <div class="testimonial-wrapper" id="testimonialWrapper">
+          <div class="testimonial-card">
+            <img src="assets/Abbie.png" alt="Abbie Harvey" />
+            <blockquote>
+              <h3>Abbie Harvey</h3>
+              <p>
+                I have been caring for my mom & dad off and on for about 10
+                years now, and I know the importance of me being there for
+                appointments. Older people need attention, love and care that
+                they truly deserve.
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="testimonial-card">
+            <img src="assets/Tom.png" alt="Tom" />
+            <blockquote>
+              <h3>Tom</h3>
+              <p>
+                Being part of this journey has taught me patience and kindness.
+                Supporting my parents has brought us closer and made our family
+                stronger.
+              </p>
+            </blockquote>
+          </div>
+
+          <div class="testimonial-card">
+            <img src="assets/Tayler.png" alt="Tayler" />
+            <blockquote>
+              <h3>Tayler</h3>
+              <p>
+                Helping my grandparents daily has been one of the most
+                fulfilling experiences of my life. This platform helped me stay
+                organized and connected.
+              </p>
+            </blockquote>
+          </div>
+        </div>
+
+        <button class="slider-btn right" onclick="nextSlide()">&#10095;</button>
+      </div>
+      <div class="dots" id="dots"></div>
+    </section>
+
+    <section class="organize">
+      <h2>WE <span>CAN ORGANIZE EVERYTHING</span></h2>
+      <div class="services">
+        <div class="tooltip-container">
+          <button>Needs Assessment</button>
+          <span class="tooltip-text"
+            >We assess your needs thoroughly to start the right path.</span
+          >
+        </div>
+
+        <div class="tooltip-container">
+          <button>Treatment Planning & Placement</button>
+          <span class="tooltip-text"
+            >We help plan and place you in the right treatment programs.</span
+          >
+        </div>
+
+        <div class="tooltip-container">
+          <button>Transportation & Logistics</button>
+          <span class="tooltip-text"
+            >We handle all transport and logistics with ease and care.</span
+          >
+        </div>
+
+        <div class="tooltip-container">
+          <button class="highlight">Insurance Advocacy</button>
+          <span class="tooltip-text"
+            >We fight for the coverage and support you deserve.</span
+          >
+        </div>
+
+        <div class="tooltip-container">
+          <button>Employment Advocacy</button>
+          <span class="tooltip-text"
+            >We support your return to work and protect your rights.</span
+          >
+        </div>
+
+        <div class="tooltip-container">
+          <button>Aftercare Planning</button>
+          <span class="tooltip-text"
+            >We ensure you have support after treatment ends.</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-text">
+        <h2>WATCH <span>THE VIDEO</span></h2>
+        <ul>
+          <li>✔ Needs Assessment</li>
+          <li>✔ Insurance Advocacy</li>
+          <li>✔ Treatment Planning & Placement</li>
+        </ul>
+      </div>
+      <div class="video-box">
+        <button id="playButton">
+          <img src="assets/Group 44-3.png" alt="Play" />
+        </button>
+        <video id="promoVideo" width="400" controls style="display: none">
+          <source src="assets/video.mp4" type="video/mp4" />
+        </video>
+      </div>
+    </section>
+
+    <footer>
+      <p>@2021 Get an Intervention Inc. All rights reserved.</p>
+      <div class="footer-links">
+        <a href="#">Privacy Policy</a> | <a href="#">Terms of Use</a> |
+        <a href="#">Site Map</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
