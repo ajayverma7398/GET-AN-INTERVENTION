@@ -47,12 +47,12 @@ A modern, responsive website for "Get An Intervention" - a service that helps or
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/ajayverma7398/Project-JavaScript.git
+   git clone https://github.com/ajayverma7398/GET-AN-INTERVENTION.git
    ```
 
 2. Navigate to the project directory:
    ```bash
-   cd Project-JavaScript
+   cd GET-AN-INTERVENTION
    ```
 
 3. Open `index.html` in your web browser to view the website.
@@ -90,4 +90,4 @@ This project is part of the Get An Intervention Inc. website. All rights reserve
 
 ---
 
-*Built with ❤️ by Ajay Kumar Verma* 
+*Built with ❤️ by Ajay Kumar Verma*
