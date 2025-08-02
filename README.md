@@ -23,7 +23,7 @@ A modern, responsive website for "Get An Intervention" - a service that helps or
 │   ├── *.png          # Various PNG images
 │   ├── *.jpg          # Background images
 │   ├── *.svg          # SVG graphics
-│   └── video.mp4      # Promotional video
+│   └── video.mp4      # Promotional video (not included due to size)
 └── README.md          # Project documentation
 ```
 
