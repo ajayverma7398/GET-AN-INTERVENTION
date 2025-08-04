@@ -242,7 +242,7 @@ nav ul li a:hover::after {
   background: #fff;
   padding: 3rem 5vw 2rem 5vw;
   border-radius: 0 0 40px 40px;
-  margin-top: 2rem; /* ⬅️ Moved section lower from top by increasing margin */
+  margin-top: 2rem;
   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
 }
 
@@ -275,15 +275,15 @@ nav ul li a:hover::after {
   font-size: 2rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
-  display: flex; /* ⬅️ Makes spacing between WE and UNDERSTAND controllable */
+  display: flex;
   justify-content: center;
   gap: 0.5rem;
 }
 
 /* Outlined 'WE' text */
 .text h2 .outline {
-  color: transparent; /* ⬅️ Hides fill color */
-  -webkit-text-stroke: 1.2px #222; /* ⬅️ Creates stroke/border effect */
+  color: transparent;
+  -webkit-text-stroke: 1.2px #222;
   font-weight: 800;
 }
 
@@ -359,8 +359,8 @@ nav ul li a:hover::after {
 }
 
 .slider-btn {
-  background: #f9f9f9dd; /* Match the section background */
-  color: #cac7c7; /* Grey arrow color */
+  background: #f9f9f9dd;
+  color: #cac7c7;
   border: none;
   cursor: pointer;
   padding: 0.6rem 0.8rem;
@@ -442,7 +442,7 @@ nav ul li a:hover::after {
   font-size: 1rem;
   font-weight: 600;
   width: 270px;
-  height: 80px; /* ✅ Set a fixed height for uniformity */
+  height: 80px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -450,7 +450,7 @@ nav ul li a:hover::after {
   cursor: pointer;
   transition: all 0.2s ease-in-out;
   box-sizing: border-box;
-  white-space: normal; /* ✅ Allows multi-line text */
+  white-space: normal;
 }
 
 .services button:hover {
@@ -471,7 +471,7 @@ nav ul li a:hover::after {
   font-size: 0.9rem;
   line-height: 1.4;
   position: absolute;
-  top: 125%; /* Position it below the button */
+  top: 125%;
   left: 50%;
   transform: translateX(-50%);
   opacity: 0;
@@ -484,14 +484,12 @@ nav ul li a:hover::after {
   content: "";
   position: absolute;
 
-  /* 👇 CHANGED from top to bottom */
-  bottom: 100%; /* Arrow on top of the tooltip */
+  bottom: 100%;
   left: 50%;
   margin-left: -7px;
   border-width: 7px;
   border-style: solid;
 
-  /* 👇 CHANGED arrow direction color */
   border-color: transparent transparent #1c6b5d transparent;
 }
 
@@ -662,6 +660,7 @@ footer {
     max-width: 100vw;
   }
 }
+
 /* --- Desktop (min-width: 1025px) --- */
 @media (min-width: 1025px) {
   .navbar {
@@ -721,7 +720,7 @@ footer {
     padding: 1rem 2vw;
   }
   .navbar nav ul {
-    display: none; /* For hamburger menu, implement JS if needed */
+    display: none;
   }
   .hero-content-box {
     flex-direction: column;
